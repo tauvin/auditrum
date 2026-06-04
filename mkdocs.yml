@@ -29,10 +29,10 @@ nav:
       - Performance tuning: performance-tuning.md
       - Migration cookbook: migration-cookbook.md
   - Case studies:
-  - Contributing: ../CONTRIBUTING.md
-  - Security: ../SECURITY.md
-  - Changelog: ../CHANGELOG.md
-  - Roadmap: ../ROADMAP.md
+  - Contributing: contributing.md
+  - Security: security.md
+  - Changelog: changelog.md
+  - Roadmap: roadmap.md
 
 theme:
   name: material
